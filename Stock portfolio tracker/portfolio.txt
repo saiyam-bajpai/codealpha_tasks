@@ -1,0 +1,5 @@
+Stock Portfolio Summary
+CODEALPHA : Rs 15000
+Total Investment: Rs 15000Stock Portfolio Summary
+MICROSOFT : Rs 3200
+Total Investment: Rs 3200
